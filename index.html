@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head></head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title>billjons | FullstackNotes</title>
+        <link rel="stylesheet" href="style.css"/>
+    </head>
+    <body>
+        <nav>
+            <h1>billjons FullstackNotes</h1>
+            <ul>
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="projects">proyek</a></li>
+                <li><a href="#about">Tentang saya</a></li>
+                <li><a href="#contact">kontak</a></li>
+            </ul>
+        </nav>
+        <section id="home" class="hero">
+            <h2>hay, <span>saya bil</span></h2>
+            <p>web developer | programer | Tech Enthusiast</p>
+            <button onclick="scrolltocontact()">Hubungi saya</button>
+        </section>
+
+        <section id="about" class="section">
+            <h2>tentang saya</h2>
+            <p>saya adalah seorang web developer yang fokus pada pembuatan website</p>
+        </section>
+
+        <section id="projects" class="section">
+            <h2>projects</h2>
+           <!--<p>beberap proyek yang telah kerjakan.</p> -->
+
+            <div class="projects-list">
+                <div class="card">
+                    <h3>projects 1</h3>
+                    <p>website e-commerce sederhana menggunakan HTML, CSS, dan JavaScript.</p>
+
+                </div>
+
+                <div class="card">
+                    <h3>projects 2</h3>
+                    <p>aplikasi manajemen berbasis web dengan fitur CRUT menggunakan React dan nod.</p>
+
+                </div>
+
+                <div class="card">
+                    <h3>projects 3</h3>
+                    <p>blog pribadi dengan sistem autentikasi menggunakan Django dan postgresSQL.</p>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section id="contac" class="section">
+            <h2>kontak saya</h2>
+
+            <form id="contactform">
+                <input type="text" placeholder="=masukan nama" required/>
+                <input type="email" placeholder="masukan email" required/>
+                <textarea aria-placeholder="pesan anda" required></textarea>
+                <button type="submit">kirim</button>
+
+            </form>
+
+            <p id="message" class="message"></p>
+
+        </section>
+
+        <footer>
+            <p>&copy; 2005 billjons. All rights reserved.</p>
+        </footer>
+
+
+
+    </body>
+    <script src="./script.js"></script>
